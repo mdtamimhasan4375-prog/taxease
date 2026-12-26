@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a consultation — TaxEase Pro</title><meta name="description" content="Book a TaxEase Pro tax consultation in three steps — service, consultant, time and payment.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="wrap"><span>📅 Individual return deadline <b>30 November</b> — <b data-daysleft>—</b> days left</span><span>☎ Hotline <b>09612-345678</b> · Sat–Thu 9am–9pm</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i>৳</i>TaxEase<span> Pro</span></a>
+<button class="iconbtn burger" id="burger" aria-label="Menu">☰ Menu</button>
+<nav id="mainnav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="calculator.html">Tax Calculator</a><a href="experts.html">Consultants</a><a href="book.html">Book</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<button class="iconbtn" id="themeBtn">🌙 Dark</button><span id="authArea"></span></div></header>
+<main class="wrap">
+<section><p class="eyebrow">Book a consultation</p><h1>Three steps to a filed return</h1>
+<p id="planNote"></p>
+<div class="steps"><div class="step on" id="stepTab1">1 · Service & time</div><div class="step" id="stepTab2">2 · Your details</div><div class="step" id="stepTab3">3 · Payment & confirm</div></div>
+<form id="bookForm"><div class="grid g2" style="align-items:start">
+<div class="card">
+<div id="step1"><h3>Choose service, consultant and time</h3>
+<label for="b_service">Service</label><select id="b_service"></select>
+<label for="b_expert">Consultant</label><select id="b_expert"></select>
+<label for="b_date">Consultation date</label><input id="b_date" type="date">
+<label>Available times (Bangladesh time)</label><div class="slotgrid" id="slotGrid"></div>
+<button class="btn" type="button" id="toStep2">Continue →</button></div>
+<div id="step2" style="display:none"><h3>Your details</h3>
+<label for="b_name">Full name</label><input id="b_name" type="text" placeholder="e.g. Md. Ariful Islam">
+<label for="b_email">Email</label><input id="b_email" type="email" placeholder="you@example.com">
+<label for="b_phone">Mobile (01XXXXXXXXX)</label><input id="b_phone" type="tel" placeholder="01712345678">
+<label for="b_note">Anything your consultant should know? (optional)</label><textarea id="b_note" rows="3" placeholder="e.g. Two income sources, first time filing, received a notice…"></textarea>
+<p class="flex"><button class="btn ghost" type="button" id="backStep1">← Back</button><button class="btn" type="button" id="toStep3">Continue →</button></p></div>
+<div id="step3" style="display:none"><h3>Payment</h3>
+<label class="checkrow"><input type="radio" name="pay" value="bKash"><span><b>bKash</b> — pay to merchant 01712-345678, use your booking reference</span></label>
+<label class="checkrow"><input type="radio" name="pay" value="Nagad"><span><b>Nagad</b> — pay to merchant 01812-345678</span></label>
+<label class="checkrow"><input type="radio" name="pay" value="Card"><span><b>Debit / credit card</b> — secure payment link sent by email</span></label>
+<label class="checkrow"><input type="radio" name="pay" value="Cash at office"><span><b>Cash at office</b> — Gulshan, Dhaka or Chattogram branch</span></label>
+<label class="checkrow"><input type="checkbox" id="b_agree"><span>I agree to the terms of service and confirm my information is accurate.</span></label>
+<p class="flex"><button class="btn ghost" type="button" id="backStep2">← Back</button><button class="btn gold" type="submit">Confirm booking</button></p></div>
+</div>
+<div class="card"><h3>Booking summary</h3><div id="bookSummary"></div>
+<p class="muted small">Free rescheduling up to 6 hours before your session. Full refund if we cannot assign a consultant within 24 hours.</p>
+<img class="roundimg" style="height:210px" src="images/calendar.jpg" alt="Planning tax filing dates on a calendar with a calculator"></div>
+</div></form></section>
+<div class="modal" id="successModal"><div class="modalbox"><div class="icon">🎉</div><h2>Booking confirmed!</h2><div id="successBody"></div><button class="btn" id="closeSuccess">Go to my dashboard</button></div></div>
+</main>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>TaxEase Pro</h3><p>Bangladesh's friendly tax filing service — e-returns, VAT, TIN and expert advice for individuals, freelancers and businesses since 2019.</p>
+<form id="newsForm"><label for="newsEmail">Deadline reminders by email</label><div class="flex"><input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button class="btn gold" type="submit">Subscribe</button></div></form></div>
+<div><h3>Services</h3><a href="services.html">All services & pricing</a><a href="calculator.html">Income tax calculator</a><a href="experts.html">Meet the consultants</a><a href="book.html">Book a consultation</a></div>
+<div><h3>Company</h3><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h3>Account</h3><a href="signup.html">Create account</a><a href="login.html">Log in</a><a href="forgot.html">Reset password</a></div>
+</div><hr style="border-color:#21485e"><p class="small">© <span id="year"></span> TaxEase Pro Ltd. · Level 8, Gulshan Avenue, Dhaka 1212 · hello@taxeasepro.example · Estimates on this site follow FY 2025–26 slabs and are guidance, not a substitute for professional advice on your specific case.</p></div></footer>
+<script src="app.js"></script></body></html>

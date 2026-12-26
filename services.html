@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services & pricing — TaxEase Pro</title><meta name="description" content="TaxEase Pro services — individual and business tax returns, VAT Mushak, e-TIN, notice support and year-round plans.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="wrap"><span>📅 Individual return deadline <b>30 November</b> — <b data-daysleft>—</b> days left</span><span>☎ Hotline <b>09612-345678</b> · Sat–Thu 9am–9pm</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i>৳</i>TaxEase<span> Pro</span></a>
+<button class="iconbtn burger" id="burger" aria-label="Menu">☰ Menu</button>
+<nav id="mainnav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="calculator.html">Tax Calculator</a><a href="experts.html">Consultants</a><a href="book.html">Book</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<button class="iconbtn" id="themeBtn">🌙 Dark</button><span id="authArea"></span></div></header>
+<main class="wrap">
+<section><p class="eyebrow">Services & pricing</p><h1>Fixed prices. No hourly surprises.</h1>
+<p class="lead">Every service includes document checklist, consultant review call and filing acknowledgement. Search, filter and book in minutes.</p>
+<div class="toolbar"><div><label for="svcSearch">Search services</label><input id="svcSearch" type="search" placeholder="e.g. VAT, freelancer, notice…"></div>
+<div><label for="svcCat">Category</label><select id="svcCat"><option>All</option><option>Individual</option><option>Business</option><option>Advisory</option></select></div>
+<div><label for="svcSort">Sort by</label><select id="svcSort"><option value="pop">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+<p class="muted small" id="svcCount"></p>
+<div class="grid g3" id="serviceGrid"></div></section>
+
+<section><p class="eyebrow center">Year-round plans</p><h2 class="center">Stay compliant all year, not just in November</h2>
+<div class="grid g3">
+<div class="card center"><h3>Essential</h3><p class="price">৳2,999<span class="muted small">/year</span></p><ul style="text-align:left"><li>Annual e-return filing</li><li>Deadline reminders</li><li>Email support</li><li>Document vault</li></ul><button class="btn ghost" data-plan="Essential">Choose Essential</button></div>
+<div class="card center" style="border:2px solid var(--green)"><span class="pill">Most popular</span><h3>Professional</h3><p class="price">৳6,999<span class="muted small">/year</span></p><ul style="text-align:left"><li>Everything in Essential</li><li>Quarterly tax planning calls</li><li>Investment rebate optimisation</li><li>Priority consultant access</li></ul><button class="btn" data-plan="Professional">Choose Professional</button></div>
+<div class="card center"><h3>Business</h3><p class="price">৳24,999<span class="muted small">/year</span></p><ul style="text-align:left"><li>Everything in Professional</li><li>Monthly VAT Mushak 9.1</li><li>TDS/VDS returns</li><li>Audit & notice support</li></ul><button class="btn ghost" data-plan="Business">Choose Business</button></div>
+</div></section>
+
+<section><div class="grid g2" style="align-items:center"><div><img class="roundimg" style="height:320px" src="images/taxes.jpg" alt="Tax documents and calculator arranged on a desk"></div>
+<div><h2>Not sure which service you need?</h2><p class="muted">Book a free 10-minute discovery call. We will look at your income sources and tell you exactly which filing applies — and if you do not need us, we will say so.</p><a class="btn" href="book.html">Book a free discovery call</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>TaxEase Pro</h3><p>Bangladesh's friendly tax filing service — e-returns, VAT, TIN and expert advice for individuals, freelancers and businesses since 2019.</p>
+<form id="newsForm"><label for="newsEmail">Deadline reminders by email</label><div class="flex"><input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button class="btn gold" type="submit">Subscribe</button></div></form></div>
+<div><h3>Services</h3><a href="services.html">All services & pricing</a><a href="calculator.html">Income tax calculator</a><a href="experts.html">Meet the consultants</a><a href="book.html">Book a consultation</a></div>
+<div><h3>Company</h3><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h3>Account</h3><a href="signup.html">Create account</a><a href="login.html">Log in</a><a href="forgot.html">Reset password</a></div>
+</div><hr style="border-color:#21485e"><p class="small">© <span id="year"></span> TaxEase Pro Ltd. · Level 8, Gulshan Avenue, Dhaka 1212 · hello@taxeasepro.example · Estimates on this site follow FY 2025–26 slabs and are guidance, not a substitute for professional advice on your specific case.</p></div></footer>
+<script src="app.js"></script></body></html>

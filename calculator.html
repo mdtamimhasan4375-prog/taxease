@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Income tax calculator FY 2025–26 — TaxEase Pro</title><meta name="description" content="Free Bangladesh income tax calculator with FY 2025–26 slabs, investment rebate and TDS credit.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="wrap"><span>📅 Individual return deadline <b>30 November</b> — <b data-daysleft>—</b> days left</span><span>☎ Hotline <b>09612-345678</b> · Sat–Thu 9am–9pm</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i>৳</i>TaxEase<span> Pro</span></a>
+<button class="iconbtn burger" id="burger" aria-label="Menu">☰ Menu</button>
+<nav id="mainnav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="calculator.html">Tax Calculator</a><a href="experts.html">Consultants</a><a href="book.html">Book</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<button class="iconbtn" id="themeBtn">🌙 Dark</button><span id="authArea"></span></div></header>
+<main class="wrap">
+<section><p class="eyebrow">Free tool</p><h1>Bangladesh income tax calculator</h1>
+<p class="lead">FY 2025–26 slabs: first ৳3,75,000 tax-free (higher for women, seniors, persons with disability and gazetted freedom fighters), then 5%, 10%, 15%, 20% and 25%. Investment rebate is 15% of eligible investment, capped at 3% of taxable income or ৳10,00,000.</p>
+<div class="grid g2" style="align-items:start">
+<form class="card" id="calcForm"><h3>Your income (yearly, ৳)</h3>
+<label for="c_salary">Salary & allowances</label><input id="c_salary" type="number" min="0" value="960000">
+<label for="c_business">Business / professional income</label><input id="c_business" type="number" min="0" value="0">
+<label for="c_rent">House rent received</label><input id="c_rent" type="number" min="0" value="0">
+<label for="c_other">Other income (interest, capital gains…)</label><input id="c_other" type="number" min="0" value="45000">
+<label for="c_category">Taxpayer category</label>
+<select id="c_category"><option value="general">General (threshold ৳3,75,000)</option><option value="women">Woman (threshold ৳4,25,000)</option><option value="senior">Senior citizen 65+ (threshold ৳4,25,000)</option><option value="disabled">Person with disability (threshold ৳5,00,000)</option><option value="fighter">Gazetted freedom fighter (threshold ৳5,25,000)</option></select>
+<label for="c_investment">Eligible investment (DPS, Sanchayapatra, shares, insurance…)</label><input id="c_investment" type="number" min="0" value="240000">
+<label for="c_tds">Tax already deducted at source (TDS)</label><input id="c_tds" type="number" min="0" value="18000">
+<p class="flex"><button class="btn" type="button" id="saveEstimate">Save estimate</button><button class="btn ghost" type="button" id="printEstimate">Print summary</button><button class="btn ghost" type="button" id="resetCalc">Reset</button></p>
+</form>
+<div class="card"><h3>Your estimate</h3>
+<p class="muted" style="margin:0">Total taxable income</p><p class="price" id="r_income">—</p>
+<p class="muted" style="margin:0">Net tax payable</p><p class="bigresult" id="r_payable">—</p>
+<p id="r_due"></p><p class="muted small" id="r_meta"></p>
+<table><thead><tr><th>Slab</th><th>Amount</th><th>Tax</th></tr></thead><tbody id="r_rows"></tbody></table>
+<p class="muted small">Minimum tax ৳5,000 applies where taxable income exceeds the threshold. This estimate is guidance — your consultant confirms the final figure from documents.</p>
+<a class="btn gold" href="book.html">Have an expert file it for me</a></div>
+</div></section>
+<section><div class="grid g3">
+<div class="card"><div class="icon">🧮</div><h3>Slabs explained</h3><p class="muted">Only the income inside each slab is taxed at that slab's rate — crossing into 15% never re-taxes your whole income.</p></div>
+<div class="card"><div class="icon">🌱</div><h3>Rebate that pays you</h3><p class="muted">DPS, Sanchayapatra, listed shares and life insurance premiums earn a 15% rebate. Timing investments before 30 June matters.</p></div>
+<div class="card"><div class="icon">🧾</div><h3>TDS is not extra tax</h3><p class="muted">Tax deducted from salary, bank interest or rent is credited against your final bill — keep every challan and certificate.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>TaxEase Pro</h3><p>Bangladesh's friendly tax filing service — e-returns, VAT, TIN and expert advice for individuals, freelancers and businesses since 2019.</p>
+<form id="newsForm"><label for="newsEmail">Deadline reminders by email</label><div class="flex"><input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button class="btn gold" type="submit">Subscribe</button></div></form></div>
+<div><h3>Services</h3><a href="services.html">All services & pricing</a><a href="calculator.html">Income tax calculator</a><a href="experts.html">Meet the consultants</a><a href="book.html">Book a consultation</a></div>
+<div><h3>Company</h3><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h3>Account</h3><a href="signup.html">Create account</a><a href="login.html">Log in</a><a href="forgot.html">Reset password</a></div>
+</div><hr style="border-color:#21485e"><p class="small">© <span id="year"></span> TaxEase Pro Ltd. · Level 8, Gulshan Avenue, Dhaka 1212 · hello@taxeasepro.example · Estimates on this site follow FY 2025–26 slabs and are guidance, not a substitute for professional advice on your specific case.</p></div></footer>
+<script src="app.js"></script></body></html>

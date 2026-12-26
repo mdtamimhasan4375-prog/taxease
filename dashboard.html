@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My dashboard — TaxEase Pro</title><meta name="description" content="Your TaxEase Pro dashboard — filing checklist, document vault, consultations and saved estimates.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="wrap"><span>📅 Individual return deadline <b>30 November</b> — <b data-daysleft>—</b> days left</span><span>☎ Hotline <b>09612-345678</b> · Sat–Thu 9am–9pm</span></div></div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i>৳</i>TaxEase<span> Pro</span></a>
+<button class="iconbtn burger" id="burger" aria-label="Menu">☰ Menu</button>
+<nav id="mainnav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="calculator.html">Tax Calculator</a><a href="experts.html">Consultants</a><a href="book.html">Book</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<button class="iconbtn" id="themeBtn">🌙 Dark</button><span id="authArea"></span></div></header>
+<main class="wrap">
+<section id="dashRoot"><p class="eyebrow">My dashboard</p><h1 id="dashHello">Your tax dashboard</h1>
+<p class="lead" id="dashSub"></p>
+<div class="band" style="margin-bottom:26px"><div class="between"><div><h2>Return deadline: 30 November</h2><p class="muted">Finish your checklist and book your review before the rush.</p></div><div class="count" data-countdown></div></div></div>
+<div class="grid g2" style="align-items:start">
+<div class="card"><h3>📋 Filing checklist</h3><div class="bar"><i id="checkBar" style="width:0%"></i></div><p class="muted small" id="checkPct"></p><div id="checkList"></div></div>
+<div>
+<div class="card" style="margin-bottom:20px"><h3>🗂 Document vault</h3><div id="docList"></div>
+<label for="docInput" style="margin-top:14px;display:block">Add a document</label><input id="docInput" type="file" multiple>
+<p class="muted small">Files are listed in your browser vault for your consultant session. Bring originals or clear scans to your call.</p></div>
+<div class="card" style="margin-bottom:20px"><h3>📅 My consultations</h3><div id="bookingList"></div></div>
+<div class="card"><h3>🧮 Saved tax estimates</h3><div id="estimateList"></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>TaxEase Pro</h3><p>Bangladesh's friendly tax filing service — e-returns, VAT, TIN and expert advice for individuals, freelancers and businesses since 2019.</p>
+<form id="newsForm"><label for="newsEmail">Deadline reminders by email</label><div class="flex"><input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button class="btn gold" type="submit">Subscribe</button></div></form></div>
+<div><h3>Services</h3><a href="services.html">All services & pricing</a><a href="calculator.html">Income tax calculator</a><a href="experts.html">Meet the consultants</a><a href="book.html">Book a consultation</a></div>
+<div><h3>Company</h3><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h3>Account</h3><a href="signup.html">Create account</a><a href="login.html">Log in</a><a href="forgot.html">Reset password</a></div>
+</div><hr style="border-color:#21485e"><p class="small">© <span id="year"></span> TaxEase Pro Ltd. · Level 8, Gulshan Avenue, Dhaka 1212 · hello@taxeasepro.example · Estimates on this site follow FY 2025–26 slabs and are guidance, not a substitute for professional advice on your specific case.</p></div></footer>
+<script src="app.js"></script></body></html>
